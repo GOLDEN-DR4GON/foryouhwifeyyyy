@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kunjaah 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffd9ea,#fff5fb,#ffe6f1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    position:relative;
+}
+
+/* BACKGROUND */
+
+.blur1,
+.blur2,
+.blur3{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    animation:float 8s infinite alternate;
+}
+
+.blur1{
+    width:400px;
+    height:400px;
+    background:#ff9ecb;
+    top:-120px;
+    left:-120px;
+}
+
+.blur2{
+    width:500px;
+    height:500px;
+    background:#ffd1e5;
+    bottom:-150px;
+    right:-150px;
+}
+
+.blur3{
+    width:350px;
+    height:350px;
+    background:#ffc0dd;
+    top:40%;
+    left:40%;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(35px);
+    }
+}
+
+/* HEARTS */
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:22px;
+    animation:heartFloat linear infinite;
+}
+
+@keyframes heartFloat{
+    from{
+        transform:translateY(0) scale(0.5);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(-120vh) scale(1.4);
+        opacity:1;
+    }
+}
+
+/* MAIN CARD */
+
+.card{
+    width:100%;
+    max-width:1100px;
+    background:rgba(255,255,255,0.30);
+    backdrop-filter:blur(22px);
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:40px;
+    padding:45px;
+    position:relative;
+    z-index:5;
+    box-shadow:0 25px 70px rgba(255,105,180,0.15);
+    animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* INTRO */
+
+#intro{
+    text-align:center;
+}
+
+.mainTitle{
+    font-size:90px;
+    color:#ff4f9e;
+    font-family:'Great Vibes',cursive;
+    margin-bottom:20px;
+}
+
+.introText{
+    color:#c95a8d;
+    font-size:24px;
+    line-height:2.2;
+    max-width:850px;
+    margin:auto;
+    margin-bottom:40px;
+}
+
+/* BUTTON */
+
+button{
+    border:none;
+    padding:20px 65px;
+    border-radius:35px;
+    background:linear-gradient(135deg,#ff5ea9,#ff8dc4);
+    color:white;
+    font-size:21px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 15px 35px rgba(255,95,169,0.3);
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+/* COUNTDOWN */
+
+#countdown{
+    display:none;
+    text-align:center;
+}
+
+.timer{
+    font-size:150px;
+    font-weight:700;
+    color:#ff4f9e;
+    animation:pulse 1s infinite;
+}
+
+.wait{
+    color:#cc5b8f;
+    font-size:28px;
+    margin-top:10px;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* MAIN CONTENT */
+
+#content{
+    display:none;
+    animation:fadeIn 2s ease;
+}
+
+.teddy{
+    text-align:center;
+    font-size:100px;
+    margin-bottom:20px;
+    animation:hug 2s infinite;
+}
+
+@keyframes hug{
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.title{
+    text-align:center;
+    font-size:90px;
+    color:#ff4f9e;
+    font-family:'Great Vibes',cursive;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#c45a8c;
+    font-size:25px;
+    line-height:2;
+    margin-bottom:35px;
+}
+
+/* BIG SQUARE TEXT BOX */
+
+.textBox{
+    width:100%;
+    background:rgba(255,255,255,0.42);
+    backdrop-filter:blur(18px);
+    border-radius:35px;
+    padding:45px;
+    border:1px solid rgba(255,255,255,0.5);
+    box-shadow:0 15px 40px rgba(255,105,180,0.15);
+    margin-top:20px;
+}
+
+/* HEADINGS */
+
+.boxHeading{
+    text-align:center;
+    color:#ff4f9e;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+/* PARAGRAPHS */
+
+.bigText{
+    color:#b54f7f;
+    font-size:20px;
+    line-height:2.5;
+}
+
+.bigText p{
+    margin-bottom:35px;
+}
+
+/* LOVE TEXT */
+
+.love{
+    text-align:center;
+    margin-top:40px;
+    font-size:42px;
+    color:#ff5ea9;
+    font-family:'Great Vibes',cursive;
+    animation:glow 2s infinite;
+}
+
+@keyframes glow{
+    0%{
+        opacity:0.7;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0.7;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    body{
+        padding:12px;
+    }
+
+    .card{
+        padding:22px;
+        border-radius:30px;
+    }
+
+    .mainTitle{
+        font-size:58px;
+    }
+
+    .introText{
+        font-size:17px;
+        line-height:2;
+    }
+
+    button{
+        width:100%;
+        font-size:18px;
+        padding:18px;
+    }
+
+    .timer{
+        font-size:90px;
+    }
+
+    .wait{
+        font-size:20px;
+    }
+
+    .title{
+        font-size:60px;
+    }
+
+    .subtitle{
+        font-size:18px;
+        line-height:1.9;
+    }
+
+    .textBox{
+        padding:25px;
+        border-radius:28px;
+    }
+
+    .boxHeading{
+        font-size:28px;
+    }
+
+    .bigText{
+        font-size:16px;
+        line-height:2.2;
+    }
+
+    .love{
+        font-size:30px;
+    }
+
+    .teddy{
+        font-size:70px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BLURS -->
+
+<div class="blur1"></div>
+<div class="blur2"></div>
+<div class="blur3"></div>
+
+<!-- HEARTS -->
+
+<div class="heart" style="left:10%; animation-duration:8s;">💗</div>
+<div class="heart" style="left:20%; animation-duration:6s;">🌸</div>
+<div class="heart" style="left:35%; animation-duration:9s;">💖</div>
+<div class="heart" style="left:50%; animation-duration:7s;">✨</div>
+<div class="heart" style="left:65%; animation-duration:10s;">💕</div>
+<div class="heart" style="left:80%; animation-duration:8s;">💞</div>
+
+<div class="card">
+
+<!-- INTRO -->
+
+<div id="intro">
+
+    <h1 class="mainTitle">
+        Kunjaah... 💔
+    </h1>
+
+    <p class="introText">
+
+        Kunjaah...
+        are you really thinking about suicide right now...?
+
+        If your heart already decided everything...
+        before doing anything to yourself...
+
+        please just give me 30 seconds.
+
+        I promise...
+        I only want to tell you something from my heart.
+
+        And if after that you still feel the same...
+        then click yes Kunjaah...
+
+    </p>
+
+    <button onclick="startCountdown()">
+        Yes Kunjaah...
+    </button>
+
+</div>
+
+<!-- COUNTDOWN -->
+
+<div id="countdown">
+
+    <div class="timer" id="timer">
+        30
+    </div>
+
+    <div class="wait">
+        Please stay with me a little longer... 💗
+    </div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div id="content">
+
+    <div class="teddy">
+        🧸💞🧸
+    </div>
+
+    <h1 class="title">
+        Wait Kunjaah...
+    </h1>
+
+    <p class="subtitle">
+        You are not someone easy to lose...
+        You are someone impossible to forget. 💖
+    </p>
+
+    <!-- BIG SQUARE BOX -->
+
+    <div class="textBox">
+
+        <h2 class="boxHeading">
+            Kunjaah, are you kidding...? 🌸
+        </h2>
+
+        <div class="bigText">
+
+            <p>
+                Then why am I here trying this hard to make you stay?
+                Why would I care this deeply if you didn't matter to me?
+                Kunjaah...
+                your smile matters.
+                your voice matters.
+                your heart matters.
+                and your existence matters more than words can explain.
+            </p>
+
+            <p>
+                Listen carefully okay Kunjaah...
+                I know your heart feels exhausted.
+                I know your thoughts are hurting you badly.
+                Maybe today feels too painful.
+                Maybe you feel tired of pretending to be okay.
+                But please...
+                don't let one painful night decide your entire future.
+            </p>
+
+            <p>
+                Feelings change slowly.
+                Pain changes slowly.
+                Healing takes time.
+                And even if your mind cannot see it right now...
+                your future still deserves a chance.
+            </p>
+
+            <p>
+                Kunjaah...
+                there are still beautiful moments waiting for you.
+                More late-night talks.
+                More hugs.
+                More peaceful mornings.
+                More laughter.
+                More love.
+                More happiness.
+            </p>
+
+            <p>
+                And honestly...
+                if you disappear...
+                this world loses someone incredibly precious.
+                Someone kind.
+                Someone soft.
+                Someone worth protecting.
+            </p>
+
+            <p>
+                So please...
+                stay tonight.
+                Stay tomorrow.
+                Stay long enough to see life become softer again.
+                Stay because your heart deserves healing.
+                Stay because there are people who genuinely want you alive.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="love">
+        Forever holding you safely 🧸💖
+    </div>
+
+</div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="bgMusic" loop>
+    <source src="https://golden-dr4gon.github.io/maayajaalame/mayajaalame.mp3" type="audio/mp3">
+</audio>
+
+<script>
+
+function startCountdown(){
+
+    document.getElementById("intro").style.display = "none";
+
+    document.getElementById("countdown").style.display = "block";
+
+    let time = 30;
+
+    const timer = document.getElementById("timer");
+
+    const countdown = setInterval(() => {
+
+        time--;
+
+        timer.innerText = time;
+
+        if(time <= 0){
+
+            clearInterval(countdown);
+
+            document.getElementById("countdown").style.display = "none";
+
+            document.getElementById("content").style.display = "block";
+
+            const music = document.getElementById("bgMusic");
+
+            music.volume = 0.6;
+
+            music.play();
+
+        }
+
+    },1000);
+
+}
+
+</script>
+
+</body>
+</html>
